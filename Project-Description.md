@@ -6,18 +6,6 @@ Welcome to the Air-Gun wiki!
   </a>
 </p>
 
-<video width="320" controls>
-  <source src="Media/Keeping%20Inventory.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
-
-<p align="center">
-  <a href="https://github.com/username/repo/blob/main/Media/Keeping%20Inventory.mp4?raw=true">
-    <img src="Media/KeepingInventoryThumbnail.jpg" width="400" alt="Play Video">
-  </a>
-</p>
-
-
 <p align="center">
   <a href="https://github.com/AaryanPanigrahi/Air-Gun/blob/main/Media/Parts%20to%20Cut.mp4">
     Parts to Cut
