@@ -1,57 +1,49 @@
 # Syringe Air-Gun
 
-![hello](https://github.com/AaryanPanigrahi/Air-Gun/raw/refs/heads/main/Media/Air%20Gun%20Assembly.mp4)
+Saw a cool video on hydralics. Decided to engineer a simple Air Gun using medical syringes
 
-<p align="center">
-  <a href="https://github.com/AaryanPanigrahi/Air-Gun/blob/main/Media/Parts%20to%20Cut.mp4">
-    Parts to Cut
-  </a>
-</p>
+---
 
-<p align="center">
-  <a href="https://github.com/AaryanPanigrahi/Air-Gun/blob/main/Media/Trigger%20-%20Sectioning.mp4">
-    Trigger - Sectioning
-  </a>
-</p>
+## First Steps
 
-<p align="center">
-  <a href="https://github.com/AaryanPanigrahi/Air-Gun/blob/main/Media/Trigger%20-%20Assembly.mp4">
-    Trigger - Assembly
-  </a>
-</p>
+Deciding on the 'Net' for the gun and cutting out various sections
 
-<p align="center">
-  <a href="https://github.com/AaryanPanigrahi/Air-Gun/blob/main/Media/Barrel%20-%20Sectioning.mp4">
-    Barrel - Sectioning
-  </a>
-</p>
+https://github.com/user-attachments/assets/9caaffe5-ad51-4fbb-89d3-77728722f1ae
 
-<p align="center">
-  <a href="https://github.com/AaryanPanigrahi/Air-Gun/blob/main/Media/Barrel%20-%20Assembly.mp4">
-    Barrel - Assembly
-  </a>
-</p>
+### Trigger 
+Housing the biggest of the syringes, we cutout a section for the 'trigger' for the system
 
-<p align="center">
-  <a href="https://github.com/AaryanPanigrahi/Air-Gun/blob/main/Media/Seperator%20Construction.mp4">
-    Seperator Construction
-  </a>
-</p>
+https://github.com/user-attachments/assets/cfa4954f-4a5e-4164-ace0-07acccdcec75
 
-<p align="center">
-  <a href="https://github.com/AaryanPanigrahi/Air-Gun/blob/main/Media/Air%20Gun%20Assembly.mp4">
-    Air Gun Assembly
-  </a>
-</p>
+https://github.com/user-attachments/assets/1e07d426-b108-4b96-be18-409f963db092
 
-<p align="center">
-  <a href="https://github.com/AaryanPanigrahi/Air-Gun/blob/main/Media/Bullet%20Extraction%20and%20Loading.mp4">
-    Bullet Extraction and Loading
-  </a>
-</p>
+### Barrel
+Holding the actual 'barrel' of the gun along with the bullets
 
-<p align="center">
-  <a href="https://github.com/AaryanPanigrahi/Air-Gun/blob/main/Media/Firing%20the%20Air%20Gun.mp4">
-    Firing the Air Gun
-  </a>
-</p>
+https://github.com/user-attachments/assets/abd1a2aa-85b8-4219-a039-93506a8bc3fe
+
+https://github.com/user-attachments/assets/27e0ee55-5dc4-4dff-ad39-ed8d173e4b70
+
+### Seperator (Handle)
+The connector between the trigger and the barrel - also helping hold the gun
+
+https://github.com/user-attachments/assets/1120234a-3a77-4a7d-bd15-d00f866c8922
+
+---
+
+## Assembly
+Putting all the sections together, and hooking them up with tubes
+
+https://github.com/user-attachments/assets/9d6c2d78-3390-4207-b9e5-eeb4bcbdf30f
+
+Also tried to find a clever way to 'manufacture' bullets
+
+https://github.com/user-attachments/assets/181da120-66da-445e-bd20-ffd681f3ef45
+
+---
+
+## Final Model
+
+https://github.com/user-attachments/assets/04cbe6a1-f88e-4de1-8d63-1cad1162c764
+
+** During my testing** the gun did seem to work (haha off camerao) - I never thought I'd actually post it. No working footage unfortunately 
