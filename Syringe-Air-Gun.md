@@ -1,6 +1,6 @@
-Welcome to the Air-Gun wiki!
+# Syringe Air-Gun
 
-[hello](https://github.com/AaryanPanigrahi/Air-Gun/blob/main/Media/Keeping%20Inventory.mp4)
+![hello](https://github.com/AaryanPanigrahi/Air-Gun/raw/refs/heads/main/Media/Air%20Gun%20Assembly.mp4)
 
 <p align="center">
   <a href="https://github.com/AaryanPanigrahi/Air-Gun/blob/main/Media/Parts%20to%20Cut.mp4">
