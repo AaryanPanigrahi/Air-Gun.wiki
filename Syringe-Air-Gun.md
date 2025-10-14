@@ -46,4 +46,4 @@ https://github.com/user-attachments/assets/181da120-66da-445e-bd20-ffd681f3ef45
 
 https://github.com/user-attachments/assets/04cbe6a1-f88e-4de1-8d63-1cad1162c764
 
-** During my testing** the gun did seem to work (haha off camerao) - I never thought I'd actually post it. No working footage unfortunately 
+** During my testing** the gun did seem to work (haha off camera) - I never thought I'd actually post it. No working footage unfortunately 
